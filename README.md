@@ -26,9 +26,9 @@ I build native macOS developer tools in Swift and Rust, and co-founded [Cobay](h
 ### Writing
 
 <!-- WRITING:START -->
+- [Why I Built a Mac Terminal in Swift](https://noahqin.dev/blog/why-i-built-a-mac-terminal-in-swift) · 2026-12-20
 - [The Trip in My Camera Roll That I Never Took](https://noahqin.dev/blog/a-trip-i-never-took) · 2026-12-10
 - [The First Person to Report a Bug in Corta](https://noahqin.dev/blog/the-first-corta-bug-report) · 2026-10-17
-- [A Think Tank of Bots](https://noahqin.dev/blog/grok-bot-meetup-beijing) · 2026-09-18
 <!-- WRITING:END -->
 
 [All posts →](https://noahqin.dev)
